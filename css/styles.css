@@ -1222,3 +1222,8 @@ footer {
   footer { padding: 2rem 1.5rem; }
   #contacto { padding: 4rem 1.5rem !important; }
 }
+
+/* Responsive fixes 2026-12-26 */
+.hero-image{display:block;width:100%;max-width:100%;height:auto}
+.hero-left,.hero-right{min-width:0}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.cert-grid{grid-template-columns:1fr}}
