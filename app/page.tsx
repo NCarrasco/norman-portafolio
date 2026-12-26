@@ -253,10 +253,10 @@ export default function HomePage() {
             </ol>
           </section>
 
-          {/* Casos y proyectos */}
+          {/* Proyectos y casos de análisis */}
           <section id="casos" className="mt-20 scroll-mt-24">
             <h2 className="mb-6 text-[20px] font-semibold tracking-tight text-[var(--text)] sm:text-[22px]">
-              Casos y proyectos
+              Proyectos y casos de análisis
             </h2>
             <CaseStudies />
           </section>

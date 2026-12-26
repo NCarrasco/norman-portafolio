@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 const SECTIONS = [
   { id: "sobre-mi", label: "Sobre mí" },
   { id: "experiencia", label: "Experiencia" },
-  { id: "casos", label: "Casos" },
+  { id: "casos", label: "Proyectos / Casos" },
   { id: "reconocimientos", label: "Reconocimientos" },
   { id: "contacto", label: "Contacto" },
 ] as const;
