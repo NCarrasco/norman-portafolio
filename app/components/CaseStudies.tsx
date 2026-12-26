@@ -158,22 +158,22 @@ const CASES: CaseItem[] = [
     linkLabel: "Ver repositorio en GitHub",
   },
   {
-    id: "norman-portafolio",
-    title: "Portafolio profesional (Next.js + GitHub Pages)",
-    context: "Proyecto personal · Web y CI/CD",
+    id: "comunidad-fe-y-vida",
+    title: "Comunidad Cristiana Fe y Vida (A Estrada)",
+    context: "Proyecto comunitario · Web en producción",
     summary:
-      "Portafolio técnico en Next.js 15, TypeScript y Tailwind CSS con tema claro/oscuro WCAG AA, exportación estática y despliegue automático vía GitHub Actions.",
+      "Sitio web publicado en Vercel para la Comunidad Cristiana Fe y Vida en A Estrada, orientado a información comunitaria y acceso claro desde móvil y escritorio.",
     problem:
-      "Presentar trayectoria, casos de estudio y proyectos técnicos en una web rápida, accesible y mantenible sin exponer datos sensibles.",
-    role: "Diseño, implementación y configuración de despliegue continuo.",
+      "Contar con una presencia web clara, accesible y fácil de consultar para la comunidad local en A Estrada.",
+    role: "Diseño, desarrollo y publicación del sitio web.",
     method:
-      "Arquitectura modular en Next.js 15 (App Router) con Tailwind CSS, contraste WCAG AA en tema claro y oscuro, navegación adaptativa, exportación estática y pipeline CI/CD en GitHub Actions hacia GitHub Pages.",
+      "Desarrollo web responsivo y despliegue continuo en Vercel conectado al repositorio del proyecto.",
     result:
-      "Sitio en producción con carga estática, SEO técnico (sitemap, robots, Open Graph) y publicación automática en cada push a main.",
-    evidence: "Repositorio público en GitHub.",
-    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "GitHub Actions"],
-    link: "https://github.com/NCarrasco/norman-portafolio",
-    linkLabel: "Ver repositorio en GitHub",
+      "Sitio web activo y disponible públicamente para consulta de la comunidad.",
+    evidence: "Sitio web publicado en producción.",
+    stack: ["Desarrollo Web", "Responsive", "Vercel"],
+    link: "https://comunidad-cristiana-fe-y-vida.vercel.app",
+    linkLabel: "Ver sitio en producción",
   },
 ];
 
