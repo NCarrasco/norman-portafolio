@@ -282,8 +282,7 @@ export default function HomePage() {
           </section>
 
           <footer className="mt-16 border-t border-[var(--border)] pb-12 pt-6 text-xs text-[var(--text-subtle)]">
-            © {new Date().getFullYear()} Norman Carrasco · Next.js & Tailwind
-            CSS
+            © {new Date().getFullYear()} Norman Carrasco
           </footer>
         </main>
       </div>
