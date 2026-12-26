@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+:root {
+  --bg: #f4f1ea;
+  --surface: #ffffff;
+  --surface-hover: #ebe6dc;
+  --border: #ddd6c9;
+  --border-hover: #b8ae9c;
+  --text: #171512;
+  --text-body: #2e2a25;
+  --text-muted: #524b42;
+  --text-subtle: #61594f;
+  --btn-bg: #171512;
+  --btn-text: #ffffff;
+  --btn-hover: #2e2a25;
+  --link-accent: #8a2b22;
+  --accent-soft: rgba(138, 43, 34, 0.1);
+  --accent-text: #8a2b22;
+  --emerald-soft: rgba(22, 101, 52, 0.1);
+  --emerald-text: #166534;
+  --amber-soft: rgba(138, 43, 34, 0.1);
+  --amber-text: #8a2b22;
+  --violet-soft: #ebe6dc;
+  --violet-text: #524b42;
+  --focus-ring: #8a2b22;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #141210;
+  --surface: #1d1a17;
+  --surface-hover: #26221e;
+  --border: #322c26;
+  --border-hover: #4a4138;
+  --text: #f4f1ea;
+  --text-body: #dcd6ca;
+  --text-muted: #b8b0a2;
+  --text-subtle: #9e9587;
+  --btn-bg: #f4f1ea;
+  --btn-text: #171512;
+  --btn-hover: #ffffff;
+  --link-accent: #e07a6d;
+  --accent-soft: rgba(224, 122, 109, 0.14);
+  --accent-text: #e07a6d;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --emerald-text: #6ee7b7;
+  --amber-soft: rgba(224, 122, 109, 0.14);
+  --amber-text: #e07a6d;
+  --violet-soft: rgba(244, 241, 234, 0.08);
+  --violet-text: #dcd6ca;
+  --focus-ring: #e07a6d;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    transition: none;
+  }
+}
