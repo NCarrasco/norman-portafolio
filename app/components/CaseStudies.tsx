@@ -157,6 +157,24 @@ const CASES: CaseItem[] = [
     link: "https://github.com/NCarrasco/stellapay-pos",
     linkLabel: "Ver repositorio en GitHub",
   },
+  {
+    id: "norman-portafolio",
+    title: "Portafolio profesional (Next.js + GitHub Pages)",
+    context: "Proyecto personal · Web y CI/CD",
+    summary:
+      "Portafolio técnico en Next.js 15, TypeScript y Tailwind CSS con tema claro/oscuro WCAG AA, exportación estática y despliegue automático vía GitHub Actions.",
+    problem:
+      "Presentar trayectoria, casos de estudio y proyectos técnicos en una web rápida, accesible y mantenible sin exponer datos sensibles.",
+    role: "Diseño, implementación y configuración de despliegue continuo.",
+    method:
+      "Arquitectura modular en Next.js 15 (App Router) con Tailwind CSS, contraste WCAG AA en tema claro y oscuro, navegación adaptativa, exportación estática y pipeline CI/CD en GitHub Actions hacia GitHub Pages.",
+    result:
+      "Sitio en producción con carga estática, SEO técnico (sitemap, robots, Open Graph) y publicación automática en cada push a main.",
+    evidence: "Repositorio público en GitHub.",
+    stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "GitHub Actions"],
+    link: "https://github.com/NCarrasco/norman-portafolio",
+    linkLabel: "Ver repositorio en GitHub",
+  },
 ];
 
 export function CaseStudies() {
