@@ -12,21 +12,21 @@ const EXPERIENCE = [
     role: "Subgerente de Datos, Oficina de Transformación",
     company: "Banreservas",
     summary:
-      "Liderazgo de iniciativas de datos y analítica dentro de la Oficina de Transformación, conectando el análisis de datos con las necesidades estratégicas del negocio.",
+      "Liderazgo de iniciativas de datos y analítica en la unidad de Gestión de Inteligencia de Datos, conectando el análisis con las necesidades estratégicas del negocio. Plataformas en adopción progresiva: PostgreSQL, MongoDB, Azure Databricks y Microsoft Fabric.",
   },
   {
     period: "Feb 2026 — Oct 2026",
     role: "Subgerente de Análisis del Fraude en Canales Electrónicos",
     company: "Banreservas",
     summary:
-      "Analítica de prevención de fraude en canales electrónicos, coordinación multidisciplinaria con tecnología y operaciones, seguimiento de controles e indicadores ejecutivos.",
+      "Analítica de prevención de fraude en canales electrónicos, supervisión de analistas, uso clave de FICO Falcon (eventos no monetarios, fraude interno y retail banking fase 2) y coordinación multidisciplinaria con tecnología y operaciones.",
   },
   {
     period: "Jul 2024 — Feb 2026",
     role: "Subgerente de Prevención Interna",
     company: "Banreservas",
     summary:
-      "Liderazgo de un equipo de 5 especialistas en monitoreo transaccional y analítica de prevención. Parametrización de reglas en Sentinel, reportes SQL de falsos positivos, trabajo en Falcon (eventos no monetarios, fraude interno y retail banking fase 2) y tableros en Power BI y Report Builder. Reducción significativa del volumen de casos, en trabajo conjunto con el equipo operativo.",
+      "Supervisión y coordinación en monitoreo transaccional y analítica de prevención. Parametrización de reglas en Sentinel, reportes SQL de falsos positivos, tableros en Power BI y Report Builder, y aplicativo interno de gestión de casos en .NET. Reducción significativa del volumen de casos, en trabajo conjunto con el equipo operativo.",
   },
   {
     period: "Abr 2022 — Jul 2024",
@@ -123,7 +123,7 @@ export default function HomePage() {
                   Norman Carrasco
                 </h1>
                 <p className="mt-0.5 text-[15px] text-[var(--text-muted)]">
-                  Subgerente de Datos · BI y fraude bancario
+                  Senior Data Analyst · BI y fraude bancario
                 </p>
               </div>
             </div>
