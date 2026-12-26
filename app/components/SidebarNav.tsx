@@ -60,16 +60,16 @@ export function SidebarNav({ variant = "desktop" }: { variant?: "desktop" | "mob
         aria-label="Navegación móvil"
         className="sticky top-0 z-20 -mx-6 mb-6 border-y border-[var(--border)] bg-[var(--bg)]/95 px-6 py-2.5 backdrop-blur-sm md:-mx-12 md:px-12 lg:hidden"
       >
-        <ul className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+        <ul className="no-scrollbar flex flex-nowrap items-center gap-5 overflow-x-auto">
           {SECTIONS.map((section) => {
             const isActive = activeId === section.id;
             return (
-              <li key={section.id}>
+              <li key={section.id} className="shrink-0">
                 <a
                   href={`#${section.id}`}
                   aria-current={isActive ? "location" : undefined}
                   onClick={() => setActiveId(section.id)}
-                  className={`inline-block py-1 text-xs font-medium transition-colors ${
+                  className={`inline-block whitespace-nowrap py-1 text-xs font-medium transition-colors ${
                     isActive
                       ? "border-b-2 border-[var(--accent-text)] text-[var(--accent-text)]"
                       : "text-[var(--text-muted)] hover:text-[var(--text)]"
